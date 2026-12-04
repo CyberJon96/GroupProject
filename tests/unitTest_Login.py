@@ -11,6 +11,10 @@ class ll_ATS(unittest.TestCase):
     def setUp(self):
         self.driver = webdriver.Chrome()
 
+    @unittest.skipUnless(
+        os.environ.get("MINDFUL_TEST_USERNAME") and os.environ.get("MINDFUL_TEST_PASSWORD"),
+        "Configure MINDFUL_TEST_USERNAME and MINDFUL_TEST_PASSWORD for the local login test.",
+    )
     def test_ll(self):
         driver = self.driver
         driver.maximize_window()
