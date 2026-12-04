@@ -1,3 +1,4 @@
+import os
 import unittest
 import time
 from selenium import webdriver
@@ -16,8 +17,8 @@ class ll_ATS(unittest.TestCase):
         driver.get("http://127.0.0.1:8000")
         time.sleep(1)
         driver.find_element(By.XPATH, "//a[contains(., 'Login')]").click()
-        user = "parker"
-        pwd = "5050"
+        user = os.environ["MINDFUL_TEST_USERNAME"]
+        pwd = os.environ["MINDFUL_TEST_PASSWORD"]
 
         user_input = driver.find_element(By.XPATH, "//input[@name='username']")
         pwd_input = driver.find_element(By.XPATH, "//input[@name='password']")

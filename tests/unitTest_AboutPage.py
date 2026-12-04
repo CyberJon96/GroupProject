@@ -12,8 +12,6 @@ class ll_ATS(unittest.TestCase):
     def test_ll(self):
         driver = self.driver
         driver.maximize_window()
-        user = "parker"
-        pwd = "5050"
         driver.get("http://127.0.0.1:8000")
         time.sleep(3)
         driver.find_element(By.XPATH, "//a[contains(., 'About')]").click()
