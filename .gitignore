@@ -20,3 +20,9 @@ team
 **/migrations/**
 # !**/migrations
 !**/migrations/__init__.py
+
+# Local virtual environments
+/.venv/
+/Lib/
+/Scripts/
+/pyvenv.cfg
